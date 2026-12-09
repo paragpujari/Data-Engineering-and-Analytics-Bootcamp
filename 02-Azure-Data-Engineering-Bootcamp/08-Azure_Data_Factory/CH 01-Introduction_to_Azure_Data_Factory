@@ -1,0 +1,78 @@
+1.  What is Azure Data Factory (ADF)?
+
+Ans  Azure Data Factory (ADF) is a cloud based integration service or an ETL/ELT service that plays an impprtant role
+
+     in extracting all the data from the source location, transforming the data and then passing it into the destination location.
+
+2.  What are the main components of Azure Data Factory?
+
+Ans  ADF is the clous integration services that is used to 
+    -   extract the data from the source.
+    -   transform the data.
+    -   pass it into the destination
+
+    There are total five components used in ADF
+
+    -   Pipeline -----> It can be defined as the logical grouping of all the activities that is designed to perform a data integration task.
+
+    -   Activity -----> The type of work that we can perform with the data pipeline is known as activity.
+
+    -   Dataset ----->  It can be defined as the data structure or the location where the data is present.
+
+    -   Linked Service -----> It provides the connection information between teh ADF and the external source.
+
+    -   Integration Runtime ----->  It provides the computing infrastructure capabilities by the ADF to perform the data integration task.
+
+3.  What is a Pipeline in Azure Data Factory?
+
+Ans  - A pipeline can be defined as the logical grouping of all the activities that is designed to perform a data integration task.
+
+    -   It defines the sequence of all the activities starting from the source and ending till the desctination.
+
+4.  What is an Activity in Azure Data Factory?
+
+Ans  -  An activity can be defined as an individual task or the work that we can perform inside the pipeline.
+
+5.   What is a Linked Service in ADF?
+
+Ans  -  A Linked Service defines the connection information that is needed to connect the ADF to the external data source.
+
+6.   What is a Dataset in Azure Data Factory?
+
+Ans  -  A dataset can be defined as the data structure or the location of the data that we want to use it in the pipeline.
+
+7.   What is Integration Runtime (IR) in ADF?
+
+Ans  - Integration Runtime is the computing infrastructure used by ADF to perform data integration capabilities like data movement, data copying etc.
+
+8.  What is the difference between Pipeline, Dataset, and Linked Service
+
+Ans -    | Pipeline                     | Dataset                    | Linked Service             |
+         |------------------------------|----------------------------|----------------------------|
+         | It defines logical grouping  | It defines the data        | It provides the connection |
+         | of all the activities        | structure or the location  | information that helps the |
+         | combines together to perform | of the data that we want   | ADF to get connected to the|
+         | a particular task.           | to use in a pipeline.      | external data source.      |
+
+9.   What is the difference between ETL and ELT in Azure Data Factory
+
+Ans -    |      ETL                     |           ELT                 |
+         |------------------------------|-------------------------------|
+         | ETL stands for Extract       | ELT stands for Extract Load   | 
+         | Transform and Load.          | and Transform.                |
+         |------------------------------|-------------------------------|
+         | It extracts the data from    | It extracts the data from the |
+         | the source, transforms the   | source, loads it into the     |
+         | data and then loads it into  | destination and then transform|
+         | the destination.             | the data.                     |
+
+
+10.  What is Copy Activity in Azure Data Factory, and why is it used?
+
+Ans - Copy Activity is one of the most important task used in ADF that copies the data from one
+      location to another.
+
+      It is used
+      - to copy the data from one location to another without manually writing the data movement code.
+
+      - to carry out the process in a very quick and in an optimized manner.
